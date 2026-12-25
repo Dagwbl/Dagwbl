@@ -1,12 +1,10 @@
-# Hi, I'm Dagwbl 👋
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/year-dark.svg">
+  <img src="assets/year-light.svg" width="100%" alt="My past year on GitHub drawn as perlite mortar, with one grain per day. Hotter, larger grains are busier days.">
+</picture>
 
-Building, learning, and sharing projects in public.
+# Hi, I'm Ben
 
-[Website](https://dagwbl.github.io/) · [Repositories](https://github.com/Dagwbl?tab=repositories)
+I'm a PhD student in mining engineering at the University of Alberta. I work on low-carbon mortar that helps insulate deep mines from hot rock.
 
-## Projects
-
-- [LC3-EP](https://github.com/Dagwbl/LC3-EP)
-- [nvim-config](https://github.com/Dagwbl/nvim-config)
-- [CourseUA](https://github.com/Dagwbl/CourseUA)
-- [Zotero Note Export](https://github.com/Dagwbl/zotero-note-export)
+I also write about technology, programming and life on [my blog](https://dagwbl.github.io/).
