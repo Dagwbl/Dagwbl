@@ -5,6 +5,4 @@
 
 # Hi, I'm Ben
 
-I'm a PhD student in mining engineering at the University of Alberta. I work on low-carbon mortar that helps insulate deep mines from hot rock.
-
-I also write about technology, programming and life on [my blog](https://dagwbl.github.io/).
+I'm a PhD student in mining engineering at the University of Alberta. I'm current doing visiting resesarch in Queen's University.
